@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Улица",
+    "rtsp_url_main": "rtsp://smotri:Vidosiki00@10.20.68.70:554/cam/realmonitor?channel=1&subtype=0&unicast=true",
+    "rtsp_url_sub": "rtsp://smotri:Vidosiki00@10.20.68.70:554/cam/realmonitor?channel=1&subtype=1&unicast=true"
+  },
+  {
+    "name": "Офис 2 камера",
+    "rtsp_url_main": "rtsp://stream:protocolRTSP1@10.20.208.19:554/0",
+    "rtsp_url_sub": "rtsp://stream:protocolRTSP1@10.20.208.19:554/1"
+  },
+  {
+    "name": "Парадный вход",
+    "rtsp_url_main": "rtsp://stream:protocolRTSP1@192.168.206.10:554/cam/realmonitor?channel=1&subtype=0",
+    "rtsp_url_sub": "rtsp://stream:protocolRTSP1@192.168.206.10:554/cam/realmonitor?channel=1&subtype=1"
+  },
+  {
+    "name": "Домофон",
+    "rtsp_url_main": "rtsp://stream:protocolRTSP1@192.168.206.15:554/av0_0",
+    "rtsp_url_sub": "rtsp://stream:protocolRTSP1@192.168.206.15:554/av0_1"
+  }
+]

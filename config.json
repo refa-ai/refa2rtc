@@ -1,0 +1,7 @@
+{
+  "database": "cameras.db",
+  "http_port": 8080,
+  "record_segment_sec": 900,
+  "output_path": "/var/records",
+  "restream_port": 1935
+}
